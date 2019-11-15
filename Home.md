@@ -25,6 +25,7 @@ Our project aims to develop a deep learning pipeline which will take a dataset o
 
 ### Brain Edge Detection by Emulating Anthropoid Deduction (BE.DEAD)
 **Siniša Škokić, MEF, Tomislav Smolčić, MEF**
+
 Most of the quantitative analysis in neuroscience, especially related to clinical application, still boils down to basic brain volumetry. We measure the extent of the structure or phenomenon under investigation (stroke lesion, tumor, white/grey matter etc.) and put it in various ratios to see how it compares to other subjects. Most often, the comparisons are made to brain hemispheres, nicknamed IPSI (same) and CONTRA (opposite).
 Volumetric analysis relies on accurate segmentation, which is a dull and time-consuming task that everyone would love to avoid doing. A lot of programming efforts are directed to developing automatic algorithms for intelligent segmentation. However, in searching for challenging tasks that will make you famous, like stroke lesion detection, the hemispheres are sadly neglected.
 While neuroscientists are trying to save lives by investigating neurological diseases and disorders, we are trying to save their lives by minimizing the amount of time wasted on segmentation. We are working with high-resolution scans of histological brain sections. The histological dye should in principle label the whole tissue section, but in some cases, a narrow outer band is left unstained, producing a very faint edge. This edge is something a human eye can spot, but standard edge detection algorithms have a lot of trouble detecting.
