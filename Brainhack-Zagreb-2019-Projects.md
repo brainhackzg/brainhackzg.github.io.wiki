@@ -7,7 +7,7 @@
 ***
 
 
-### Mental Fatigue Assessment During Examination Period with P300 Oddball Paradigm
+
 
 ### Mental Fatigue Assessment During Examination Period with P300 Oddball Paradigm
 **Krešimir Friganović, FER**
