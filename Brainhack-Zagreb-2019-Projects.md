@@ -16,7 +16,7 @@ Presentations: [Pitch](https://drive.google.com/file/d/16lz78bRjXiBzTM7PnyFWCpad
 ***
 
 ### Predictive Brainwave Analysis system
-**Kristijan Lucijetić, FESB **
+**Kristijan Lucijetić, FSB - UniZG**
 
 In recent years there has been a rapid development of digital technology which main goal is harnessing the ability to read human's brain activity. Although those technologies offer great potential, there are some limitations due to the sheer complexity of the human brain. For example, processing and translating acquired signals lead to a lacking and sometimes frustrating experience by users due to the non-linearity of human brain leading to long and less effective training sessions before the actual use of any product. In order to overcome these limitations our team started the development of the Predictive Brainwave Analysis system, or PBA. To demonstrate this technology, a brain computer interface will be created that will allow the user to play a basic arcade game using a commercial 16 channel EEG headset. The aim is to provide a new way of playing one of the most beloved games using only your mind ensuring a new and fun experience to the user, whilst proving the feasibility and potential of the PBA technology.
 
