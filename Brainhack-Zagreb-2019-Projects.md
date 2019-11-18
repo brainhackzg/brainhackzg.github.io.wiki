@@ -1,12 +1,13 @@
 ## [List of projects](https://drive.google.com/drive/folders/1ojtoKEHtXLwkeyOClvdzGYpWS81-FkRl?usp=sharing)
 
-* [Mental Fatigue Assessment During Examination Period with P300 Oddball Paradigm](#eeg-mental)
+* [Mental Fatigue Assessment During Examination Period with P300 Oddball Paradigm](#mental-fatigue-assessment)
 * [EEG Signal Analysis in Affective Disorders](#signal-analysis-in-affective-disorders)
 * [P3: Predictive Brainwave Analysis system](#-predictive-bainwave-analysis-system)
 
 ***
+mental-fatigue-assessment
 
-### EEG Mental
+### Mental Fatigue Assessment
 
 ### Mental Fatigue Assessment During Examination Period with P300 Oddball Paradigm
 **Krešimir Friganović, FER**
