@@ -6,6 +6,7 @@
 
 ***
 
+### EEG Mental
 
 ### Mental Fatigue Assessment During Examination Period with P300 Oddball Paradigm
 **Krešimir Friganović, FER**
@@ -36,7 +37,7 @@ As part of Brainhack 2019, we decided to tackle a global problem of increased be
 ### test
 
 
-### Mental Fatigue
+
 
 ***
 
