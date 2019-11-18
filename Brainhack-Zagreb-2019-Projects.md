@@ -19,6 +19,8 @@ Mental fatigue refers to the effects that people experience during and following
 ### EEG Signal Analysis in Affective Disorders
 **Ivana Kinder, FER**
 
+The dataset consists of EEGs recorded on patients with two different affective disorders: Bipolar disorder and Major Depressive Disorder. The recordings are of resting state EEGs and last from 15 to 20 minutes. The goal is to extract features of interest that could help in the classification of both disorders from the recordings. Steps to be implemented and investigated are preprocessing, extraction of features and finally classification. Preprocessing steps include filtering, rereferencing, removal of artifacts through rejection of continuous data and rejection of independent components, using algorithms for semiautomated component rejection, such as MARA and ICLabel. Features to be extracted can include features such as spectral power, entropy and asymmetry scores. Finally, machine learning algorithms are to be used to investigate which features are relevant for the classification of these two disorders.
+
 Presentations: [Pitch](https://drive.google.com/file/d/16lz78bRjXiBzTM7PnyFWCpadJPQjpjYa/view?usp=sharing) + [Final](https://drive.google.com/file/d/1MnNtacaNVgAsIT7R5y_0mJtOpUsfPd0S/view?usp=sharing)
 
 ***
