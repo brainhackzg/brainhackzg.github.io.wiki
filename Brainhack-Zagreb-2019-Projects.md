@@ -1,7 +1,12 @@
 ## [List of projects](https://drive.google.com/drive/folders/1ojtoKEHtXLwkeyOClvdzGYpWS81-FkRl?usp=sharing)
 
+* Research and Data science projects
+** [Mental Fatigue Assessment During Examination Period with P300 Oddball Paradigm](#eeg-mental-fatique-assessment-during-examination-period-with-p300-oddball-paradigm)
+** [EEG Signal Analysis in Affective Disorders](#signal-analysis-in-affective-disorders)
+
+
 ***
-### Mental Fatigue Assessment During Examination Period with P300 Oddball Paradigm
+### [Mental Fatigue Assessment During Examination Period with P300 Oddball Paradigm]
 **Krešimir Friganović, FER**
 
 Mental fatigue refers to the effects that people experience during and following prolonged periods of cognitive activity that requires work efficiency. In order to evaluate the effects of sleepiness and the mental fatigue we used visual discrimination task to evoke the P300 potential. Subject are recorded two times: immediately after midterm exam and during break period after midterms. The main goal of this project is to analysis continuous EEG data and extract features relevant to sleepiness and mental fatigue, such as individual alpha frequency, frequency band ratios, and spatio-temporal features. In order to evaluate effect of midterm exams on mental fatigue, classification and analysis of selected features is set as main task in this project.
