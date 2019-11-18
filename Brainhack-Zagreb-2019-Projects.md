@@ -1,8 +1,7 @@
 ## [List of projects](https://drive.google.com/drive/folders/1ojtoKEHtXLwkeyOClvdzGYpWS81-FkRl?usp=sharing)
 
-* Research and Data science projects
-** [Mental Fatigue Assessment During Examination Period with P300 Oddball Paradigm](#eeg-mental-fatique-assessment-during-examination-period-with-p300-oddball-paradigm)
-** [EEG Signal Analysis in Affective Disorders](#signal-analysis-in-affective-disorders)
+* [Mental Fatigue Assessment During Examination Period with P300 Oddball Paradigm](#eeg-mental-fatique-assessment-during-examination-period-with-p300-oddball-paradigm)
+*[EEG Signal Analysis in Affective Disorders](#signal-analysis-in-affective-disorders)
 
 
 ***
@@ -13,7 +12,7 @@ Mental fatigue refers to the effects that people experience during and following
 
 ***
 
-### EEG Signal Analysis in Affective Disorders
+### [EEG Signal Analysis in Affective Disorders]
 **Ivana Kinder, FER**
 
 Presentations: [Pitch](https://drive.google.com/file/d/16lz78bRjXiBzTM7PnyFWCpadJPQjpjYa/view?usp=sharing) + [Final](https://drive.google.com/file/d/1MnNtacaNVgAsIT7R5y_0mJtOpUsfPd0S/view?usp=sharing)
