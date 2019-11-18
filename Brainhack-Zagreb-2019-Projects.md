@@ -2,7 +2,7 @@
 
 * [Mental Fatigue Assessment During Examination Period with P300 Oddball Paradigm](#-eeg-mental-fatique-assessment-during-examination-period-with-p300-oddball-paradigm)
 * [EEG Signal Analysis in Affective Disorders](#signal-analysis-in-affective-disorders)
-* [P3: Predictive Brainwave Analysis system] (#-predictive-bainwave-analysis-system)
+* [P3: Predictive Brainwave Analysis system](#-predictive-bainwave-analysis-system)
 
 ***
 ### Mental Fatigue Assessment During Examination Period with P300 Oddball Paradigm
