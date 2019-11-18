@@ -1,4 +1,4 @@
-# [Brainhack Zagreb 2019](https://drive.google.com/drive/folders/1ojtoKEHtXLwkeyOClvdzGYpWS81-FkRl?usp=sharing)
+# [Brainhack Zagreb 2019 Projects](https://drive.google.com/drive/folders/1ojtoKEHtXLwkeyOClvdzGYpWS81-FkRl?usp=sharing)
 
 ### EEG Signal Analysis in Affective Disorders
 **Ivana Kinder, FER**
