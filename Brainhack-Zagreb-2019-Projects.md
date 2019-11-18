@@ -7,7 +7,7 @@
 ***
 mental-fatigue-assessment-during-examination-period-with
 
-### Mental Fatigue Assessment
+### Mental Fatigue Assessment During Examination Period with
 
 ### Mental Fatigue Assessment During Examination Period with P300 Oddball Paradigm
 **Krešimir Friganović, FER**
