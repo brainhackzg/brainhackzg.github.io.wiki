@@ -1,7 +1,7 @@
 ## [List of projects](https://drive.google.com/drive/folders/1ojtoKEHtXLwkeyOClvdzGYpWS81-FkRl?usp=sharing)
 
-* [EEG-MentalFatigue Mental Fatigue Assessment During Examination Period with P300 Oddball Paradigm](#mental-fatigue-assessment-during-examination-period-with-p300-oddball-paradigm)
-* [EEG-AffectiveDisorders: EEG Signal Analysis in Affective Disorders](#eeg-signal-analysis-in-affective-disorders)
+* [Mental Fatigue Assessment During Examination Period with P300 Oddball Paradigm](#mental-fatigue-assessment-during-examination-period-with-p300-oddball-paradigm)
+* [EEG Signal Analysis in Affective Disorders](#eeg-signal-analysis-in-affective-disorders)
 * [PBAS: Predictive Brainwave Analysis system](#predictive-brainwave-analysis-system)
 * [CT-CADe: Computer aided brain pathology detection in CT images](#computer-aided-brain-pathology-detection-in-ct-images)
 * [BE.DEAD: Brain Edge Detection by Emulating Anthropoid Deduction](#brain-edge-detection-by-emulating-anthropoid-deduction)
