@@ -1,18 +1,22 @@
-# [Brainhack Zagreb 2019 Projects](https://drive.google.com/drive/folders/1ojtoKEHtXLwkeyOClvdzGYpWS81-FkRl?usp=sharing)
+## [List of projects](https://drive.google.com/drive/folders/1ojtoKEHtXLwkeyOClvdzGYpWS81-FkRl?usp=sharing)
+
+### Mental Fatigue Assessment During Examination Period with P300 Oddball Paradigm
+**Krešimir Friganović, FER**
+
+Mental fatigue refers to the effects that people experience during and following prolonged periods of cognitive activity that requires work efficiency. In order to evaluate the effects of sleepiness and the mental fatigue we used visual discrimination task to evoke the P300 potential. Subject are recorded two times: immediately after midterm exam and during break period after midterms. The main goal of this project is to analysis continuous EEG data and extract features relevant to sleepiness and mental fatigue, such as individual alpha frequency, frequency band ratios, and spatio-temporal features. In order to evaluate effect of midterm exams on mental fatigue, classification and analysis of selected features is set as main task in this project.
+
+***
 
 ### EEG Signal Analysis in Affective Disorders
 **Ivana Kinder, FER**
 
-Mental fatigue refers to the effects that people experience during and following prolonged periods of cognitive activity that requires work efficiency. In order to evaluate the effects of sleepiness and the mental fatigue we used visual discrimination task to evoke the P300 potential. Subject are recorded two times: immediately after midterm exam and during break period after midterms. The main goal of this project is to analysis continuous EEG data and extract features relevant to sleepiness and mental fatigue, such as individual alpha frequency, frequency band ratios, and spatio-temporal features. In order to evaluate effect of midterm exams on mental fatigue, classification and analysis of selected features is set as main task in this project.
-
-Materials: 
-- [Pitch](https://drive.google.com/file/d/16lz78bRjXiBzTM7PnyFWCpadJPQjpjYa/view?usp=sharing)
+Presentations: [Pitch](https://drive.google.com/file/d/16lz78bRjXiBzTM7PnyFWCpadJPQjpjYa/view?usp=sharing) + [Final](https://drive.google.com/file/d/1MnNtacaNVgAsIT7R5y_0mJtOpUsfPd0S/view?usp=sharing)
 
 ***
 
 
 ### Predictive Brainwave Analysis system
-**Kristijan Lucijetić, FER**
+**Kristijan Lucijetić, **
 
 In recent years there has been a rapid development of digital technology which main goal is harnessing the ability to read human's brain activity. Although those technologies offer great potential, there are some limitations due to the sheer complexity of the human brain. For example, processing and translating acquired signals lead to a lacking and sometimes frustrating experience by users due to the non-linearity of human brain leading to long and less effective training sessions before the actual use of any product. In order to overcome these limitations our team started the development of the Predictive Brainwave Analysis system, or PBA. To demonstrate this technology, a brain computer interface will be created that will allow the user to play a basic arcade game using a commercial 16 channel EEG headset. The aim is to provide a new way of playing one of the most beloved games using only your mind ensuring a new and fun experience to the user, whilst proving the feasibility and potential of the PBA technology.
 
