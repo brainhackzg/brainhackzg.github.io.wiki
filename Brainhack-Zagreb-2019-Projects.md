@@ -14,6 +14,8 @@
 
 Mental fatigue refers to the effects that people experience during and following prolonged periods of cognitive activity that requires work efficiency. In order to evaluate the effects of sleepiness and the mental fatigue we used visual discrimination task to evoke the P300 potential. Subject are recorded two times: immediately after midterm exam and during break period after midterms. The main goal of this project is to analysis continuous EEG data and extract features relevant to sleepiness and mental fatigue, such as individual alpha frequency, frequency band ratios, and spatio-temporal features. In order to evaluate effect of midterm exams on mental fatigue, classification and analysis of selected features is set as main task in this project.
 
+Presentations: [Pitch](https://drive.google.com/open?id=1U3oVn0s0sW8wrjLlMM_l2DASYgV0Zn2r) + [Final](https://drive.google.com/open?id=1Ql2UuBR5iMZ--UCzhjh89qgIf9aa40kI)
+
 ***
 
 ### EEG Signal Analysis in Affective Disorders
